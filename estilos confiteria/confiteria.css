@@ -1,0 +1,280 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+nav {
+    height: 80px;
+    background-color: #3f2b1c;
+    margin: auto;
+}
+
+img {
+    width: 250px;
+    height: 80px;
+    float: left;
+}
+p{
+    float: right;
+}
+h1 {
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular';
+    padding: 6px;
+    float: left;
+    color: #efe2c0;
+    font-size: 18px;
+}
+
+p{
+    margin-top: 30px;
+    margin-right: 10px;
+}
+
+a {
+    color: greenyellow;
+}
+
+a:hover {
+    color: red;
+}
+
+.div1,
+.div2,
+.div3,
+.div4,
+.div5,
+.div6 {
+    border-radius: 10px;
+    box-shadow: 3px 3px 15px 4px black;
+}
+
+.div1:hover,
+.div2:hover,
+.div3:hover,
+.div4:hover,
+.div5:hover,
+.div6:hover {
+    animation-duration: 1.3s;
+    animation-name: escala;
+    animation-iteration-count: infinite;
+}
+
+@keyframes escala {
+    0% {
+        transform: scale(1.0, 1.0);
+    }
+
+    48% {
+        transform: scale(1.08, 1.08);
+    }
+
+    52% {
+        transform: scale(1.08, 1.08);
+    }
+
+    100% {
+        transform: scale(1.0, 1.0);
+    }
+}
+
+.inicio {
+    background-image: url(../imgconfiteria/alfajor-4894324_1280.jpg);
+    height: calc(100vh - 80px);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+}
+
+.div1 {
+    background-image: url(../imgconfiteria/cookies-5809181_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 130px;
+    margin: auto;
+}
+
+.div2 {
+    background-image: url(../imgconfiteria/cake-pops-693645_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 130px;
+    margin: auto;
+}
+
+.contenedorUno {
+    width: 50%;
+    height: calc(60vh);
+    display: flex;
+    flex-direction: column;
+    border-right: 5px solid black;
+}
+
+.contenedorDos {
+    width: 50%;
+    height: calc(60vh);
+    display: flex;
+    flex-direction: column;
+    border-left: 5px solid black;
+}
+
+.div3 {
+    background-image: url(../imgconfiteria/macaroons-4851545_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 400px;
+    margin: auto;
+}
+
+.div4 {
+    background-image: url(../imgconfiteria/cake-1971552_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 130px;
+    margin: auto;
+}
+
+.div5 {
+    background-image: url(../imgconfiteria/cookies-2991174_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 130px;
+    margin: auto;
+}
+
+.div6 {
+    background-image: url(../imgconfiteria/doughnuts-1868573_1280.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 500px;
+    height: 370px;
+    margin: auto;
+}
+
+.contenedor2 {
+    width: 50%;
+    height: calc(100vh);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contPrincipal1 {
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contPrincipal2 {
+    background-image: url(../imgconfiteria/white-1866105_1280.jpg);
+    overflow: hidden;
+    width: 100%;
+    height: calc(100vh - 80px);
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer {
+    height: 80px;
+    background-color: #3f2b1c;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 16px;
+    text-align: center;
+    padding: 10px;
+    color: rgb(239, 227, 194);
+}
+
+@media screen and (max-width: 1000px) {
+
+    .div3,
+    .div6 {
+        display: none;
+    }
+
+    .div1,
+    .div2,
+    .div4,
+    .div5 {
+        width: 350px;
+        margin: auto;
+        height: 130px;
+    }
+
+    .contenedor2 {
+        display: none;
+    }
+
+    .contenedorUno,
+    .contenedorDos {
+        border: none;
+    }
+
+    footer {
+        margin: auto;
+        height: auto;
+    }
+
+    .contenedorUno{
+        width: 100%;
+        height: calc(100vh);
+        display: flex;
+        flex-direction: column;
+    }
+    .contenedorDos{
+        width: 100%;
+        height: calc(100vh - 80px);
+        display: flex;
+        flex-direction: column;
+    }
+
+    img {
+        display: none;
+    }
+
+    nav {
+        display: flex;
+    }
+
+    h1 {
+        font-size: 18px;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width: 500px){
+    .div1,
+    .div2,
+    .div4,
+    .div5 {
+        width: 320px;
+        margin: auto;
+        height: 170px;
+    }
+    .contenedorUno{
+        width: 100%;
+        height: calc(100vh);
+        display: flex;
+        flex-direction: column;
+    }
+    .contenedorDos{
+        width: 100%;
+        height: calc(100vh -80px);
+        display: flex;
+        flex-direction: column;
+    }
+}
